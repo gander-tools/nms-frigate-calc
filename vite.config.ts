@@ -1,3 +1,4 @@
+import {cloudflare} from '@cloudflare/vite-plugin';
 import {defineConfig} from 'vite';
 import vue from '@vitejs/plugin-vue';
 import HtmlPlugin, {ScriptTag} from 'vite-plugin-html-config';
@@ -74,6 +75,7 @@ export default defineConfig(({command}) => {
             vue(),
             HtmlPlugin({headScripts}),
             VitePWA(pwaOptions),
+            cloudflare(),
         ],
     };
 });

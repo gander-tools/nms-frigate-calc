@@ -9,8 +9,8 @@
     "build": "dotenvx run -- vue-tsc && dotenvx run -- vite build",
     "preview": "dotenvx run -- vite preview",
     "release": "release-it --only-version",
-    "deploy:prod": "cf-wrangler build && cf deploy --prebuilt",
-    "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true cf-wrangler build && cf previews deploy --prebuilt"
+    "deploy:prod": "npm run build && cf deploy --prebuilt",
+    "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true npm run build && cf previews deploy --prebuilt"
   },
   "release-it": {
     "git": {
@@ -30,6 +30,7 @@
     "vue": "^3.5.13"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.3",
     "@tsconfig/node26": "26.0.2",
     "@types/bootstrap": "5.2.11",
     "@types/node": "26.6.12",
@@ -43,7 +44,6 @@
     "vite": "8.4.5",
     "vite-plugin-html-config": "2.0.2",
     "vite-plugin-pwa": "2.0.0",
-    "vue-tsc": "3.4.4",
-    "wrangler": "4.177.0"
+    "vue-tsc": "3.4.4"
   }
 }
