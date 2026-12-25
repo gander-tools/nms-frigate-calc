@@ -44,6 +44,6 @@
     "vite-plugin-html-config": "2.0.2",
     "vite-plugin-pwa": "2.0.0",
     "vue-tsc": "3.4.4",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   }
 }
