@@ -9,8 +9,8 @@
     "build": "dotenvx run -- vue-tsc && dotenvx run -- vite build",
     "preview": "dotenvx run -- vite preview",
     "release": "release-it --only-version",
-    "deploy:prod": "npm run build && cf-wrangler build && cf deploy --prebuilt",
-    "deploy:preview": "npm run build && CLOUDFLARE_PREVIEW_BUILD=true cf-wrangler build && cf previews deploy --prebuilt"
+    "deploy:prod": "cf-wrangler build && cf deploy --prebuilt",
+    "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true cf-wrangler build && cf previews deploy --prebuilt"
   },
   "release-it": {
     "git": {
